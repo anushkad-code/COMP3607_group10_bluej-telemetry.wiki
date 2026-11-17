@@ -9,7 +9,7 @@
 
 - **Anushka Dwarika**: Set up the GitHub repository, the Maven build and the JavaDoc site (GitHub Pages)
 - **Haeley Parbhoo**: JavaDoc for core and analytics, 
-- **Reinaldo Singh**: JavaDoc for report, TelemetryService and LogErrorHandler. README and test data
+- **Reinaldo Singh**: JavaDoc for report, TelemetryService and LogErrorHandler.
 - **All Members**: Worked together on drawing the four UML class diagrams. JavaDoc for bluej, command and model
 
 ## Wiki pages
