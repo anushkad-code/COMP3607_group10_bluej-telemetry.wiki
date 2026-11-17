@@ -6,8 +6,6 @@ Lecturers can see a student's final code, but not how the student got there. Thi
 
 **Scope area:** student coding telemetry for the BlueJ IDE.
 
-**Demo video:** [Watch on YouTube](https://youtu.be/REPLACE-WITH-VIDEO-ID)
-
 **API documentation (JavaDoc):** [https://anushkad-code.github.io/COMP3607_group10_bluej-telemetry/apidocs/](https://anushkad-code.github.io/COMP3607_group10_bluej-telemetry/apidocs/index.html)
 
 **Source code:** [github.com/anushkad-code/COMP3607_group10_bluej-telemetry](https://github.com/anushkad-code/COMP3607_group10_bluej-telemetry)
